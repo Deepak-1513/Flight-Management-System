@@ -1,0 +1,2 @@
+1001|1|Delhi,Jaipur,Mumbai|2500
+1002|2|Patna,Delhi,Jaipur,Mumbai,Goa|7300
