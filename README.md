@@ -1,7 +1,5 @@
 # Flight-Management-System
 
-# Flight Management System
-
 A modular and console-based Flight Management System developed using **C++ and Object-Oriented Programming (OOP)**. The application manages user authentication, flight booking, passenger details, and persistent e-ticket generation while optimizing travel itineraries using the **Floyd–Warshall graph algorithm**.
 
 ## Features
